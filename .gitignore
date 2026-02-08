@@ -1,3 +1,20 @@
-venv/ __pycache__/
-.ipynb_checkpoints/
-data/raw/*.en*.db
+--- Python ---
+
+pycache/.py[cod]*$py.classvenv/env/.env
+
+--- Data (Exclude large/raw data) ---
+
+data/raw/
+data/processed/*.csv*.xlsx*.json
+
+--- Database ---
+
+*.db*.sqlite.sql.dumpdatabase/db_files/.db
+
+--- IDE & System ---
+
+.vscode/.idea/.DS_StoreThumbs.db
+
+--- Jupyter Notebooks ---
+
+.ipynb_checkpoints/*/.ipynb_checkpoints/
